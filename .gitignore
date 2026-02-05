@@ -1,0 +1,3 @@
+.terraform/
+tfplan
+task-def.json
